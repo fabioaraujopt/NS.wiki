@@ -20,11 +20,13 @@ The AWS CLI stores this information in a profile (a collection of settings) name
 
 The following example shows sample values. Replace them with your own values as described in the following sections.
 
-`$ aws configure
+```
+$ aws configure
 AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
 AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 Default region name [None]: us-west-2
-Default output format [None]: json`
+Default output format [None]: json
+```
 
 If you want you can also follow the manual configuration:
 https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html
